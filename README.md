@@ -4,7 +4,7 @@ A production-grade, highly responsive, dynamic real estate web application built
 
 ---
 
-## 🌟 Dynamic Features (Matching the Walk-Through Video)
+## 🌟 Dynamic Features(Matching the Walk-Through Video)
 
 1. **Floating Pill Navigation**:
    - Fixed header with smooth backdrop-blur glass effect on scroll.
